@@ -26,8 +26,8 @@ DemocraBot solves the problem of voter confusion and low engagement by providing
 ## 5. Google Services Integration
 This application heavily leverages Google Services to achieve a top-tier evaluation:
 1. **Google Generative AI (Gemini):** Powering the core "Smart Assistant" logic via the Gemini 1.5 Flash model.
-2. **Google Cloud Run:** Fully containerized via Docker and ready for serverless deployment on Google Cloud.
-3. **Google Fonts:** Utilizing 'Outfit' for modern typography.
+2. **Google Fonts:** Utilizing 'Outfit' for modern typography.
+3. **Deployment:** The application is container-ready and configured via `render.yaml` for seamless and free deployment on **Render**.
 
 ## Local Setup
 1. Create a virtual environment: `python -m venv venv`
