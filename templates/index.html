@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DemocraBot - Election Education</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob1"></div>
+        <div class="blob blob2"></div>
+        <div class="blob blob3"></div>
+    </div>
+    
+    <div class="container">
+        <header>
+            <h1>🗳️ DemocraBot</h1>
+            <p>Your interactive guide to the election process</p>
+        </header>
+
+        <div class="main-content">
+            <div class="timeline-panel glass-panel">
+                <h2>The Election Journey</h2>
+                <div class="timeline">
+                    <div class="timeline-step">
+                        <div class="step-icon">1</div>
+                        <div class="step-content">
+                            <h3>Voter Registration</h3>
+                            <p>Verify eligibility and register before the deadline. It's the most critical first step!</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-icon">2</div>
+                        <div class="step-content">
+                            <h3>Campaigning</h3>
+                            <p>Candidates present their platforms and debate issues to win your support.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-icon">3</div>
+                        <div class="step-content">
+                            <h3>Voting Day</h3>
+                            <p>Cast your ballot at your designated polling station or via mail-in voting.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-icon">4</div>
+                        <div class="step-content">
+                            <h3>Results</h3>
+                            <p>Votes are tallied transparently and winners are officially declared.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-panel glass-panel">
+                <div class="chat-header">
+                    <h2>Ask DemocraBot</h2>
+                    <span class="pulse-indicator"></span>
+                </div>
+                <div class="chat-messages" id="chat-messages">
+                    <div class="message bot-message">
+                        Hi there! I'm DemocraBot. I can explain any part of the election process, voting steps, or timelines to you. What would you like to know?
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="user-input" placeholder="e.g., How do I register to vote?" onkeypress="handleKeyPress(event)">
+                    <button onclick="sendMessage()">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
